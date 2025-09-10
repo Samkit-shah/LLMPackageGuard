@@ -1,0 +1,6 @@
+.DS_Store 
+code/
+extract_project.py
+top-pypi-packages.min.json 
+__pycache__/
+venv/

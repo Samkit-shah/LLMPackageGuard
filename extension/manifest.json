@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Python Code Detector",
+  "version": "1.0",
+  "description": "Detects Python code in AI chat interfaces and checks for security issues",
+  "permissions": [
+    "activeTab", 
+    "scripting", 
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://localhost:5001/*",
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html" 
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
